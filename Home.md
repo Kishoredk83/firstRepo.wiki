@@ -1,6 +1,6 @@
-Welcome to the firstRepo wiki!
-mission is to, 
- become the single source of market data information to all business segments and applications within the bank.
+
+Mission 
+to become the single source of market data information to all business segments and applications within the bank.
  sourcing and provisioning such information as Securities     Indicative Data, Pricing and Corporate Action Event information  using a centralized data warehouse.
 
 Advantages 
